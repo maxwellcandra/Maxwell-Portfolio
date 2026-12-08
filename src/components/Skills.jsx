@@ -5,7 +5,7 @@ const skillCategories = [
   },
   {
     title: 'Design & Multimedia',
-    skills: ['Figma', 'Canva', 'UI/UX Design', 'Interactive Multimedia'],
+    skills: ['Figma', 'Canva', 'UI/UX Design', 'Wireframeing', 'Prototyping'],
   },
   {
     title: 'Tools',
@@ -13,7 +13,7 @@ const skillCategories = [
   },
   {
     title: 'Communication & Leadership',
-    skills: ['Communication', 'Interpersonal Communication', 'Team Management', 'Event Planning', 'Leadership', 'Project Management', 'Event Management'],
+    skills: ['Communication', 'Interpersonal Communication', 'Coordination', 'Team Management', 'Event Planning', 'Leadership', 'Project Management', 'Event Management', 'Resource Management'],
   },
 ]
 
