@@ -13,6 +13,16 @@ const projects = [
     demo: 'https://drive.google.com/file/d/1Ci-Af7DATFXQDxymFJ4nH_ows1hfjzp5/view?usp=sharing',
   },
   {
+  title: 'Tixhub',
+  type: 'User Experience Project',
+  description:
+    'A UI/UX design project for an event ticketing platform, exploring intuitive interface design, event discovery, and seamless digital ticket purchasing experiences.',
+  role: 'UI/UX Designer',
+  tools: ['Figma'],
+  image: '/images/Tixhub.png',
+  prototype: 'https://www.figma.com/proto/qlL6qWFMwcLaA9AERXGZxD/TixHub-V2?node-id=8-191&p=f&viewport=-837%2C1288%2C0.13&t=e1lYMADNcMonjJfX-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=8%3A191&page-id=0%3A1',
+  },
+  {
   title: 'ChiMatcha',
   type: 'User Experience Project',
   description:
