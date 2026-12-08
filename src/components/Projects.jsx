@@ -1,5 +1,19 @@
 const projects = [
   {
+    title: 'Zooloka',
+    type: 'Venture Creation Project',
+    description:
+      'An interactive educational application that combines AR and animal discovery to create an engaging learning experience for children. Designed the UI/UX and implemented interactive features using Figma, Unity, and Vuforia.',
+    role: 'UI/UX Designer & AR Developer',
+    tools: ['C#', 'Vuforia', 'Unity'],
+    image: '/images/Zooloka.jpg',
+    description: 'IN PROGRESS'
+    // github: 'https://github.com/maxwellcandra/FaunaDex',
+    // application: 'https://drive.google.com/file/d/1i40Y8AfxXGidTSX1V1rcSTnu54WhgIJr/view?usp=sharing',
+    // card: 'https://drive.google.com/file/d/1jUbmRtBrVuU3EpqzoZjOokQ0umR0QkUD/view?usp=sharing',
+    // demo: 'https://drive.google.com/file/d/1Ci-Af7DATFXQDxymFJ4nH_ows1hfjzp5/view?usp=sharing',
+  },
+  {
     title: 'FaunaDex',
     type: 'Extended Reality Project',
     description:
