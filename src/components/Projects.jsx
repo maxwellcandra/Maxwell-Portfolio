@@ -17,7 +17,7 @@ const projects = [
   type: 'User Experience Project',
   description:
     'A UI/UX design project created in Figma for a matcha-focused digital product, exploring branding, mobile interface design, and user experience.',
-  role: 'UI/UX Designer, Full-Stack Developer',
+  role: 'UI/UX Designer',
   tools: ['Java', 'Android Studio','Figma'],
   image: '/images/Chimatcha.jpeg',
   github: 'https://github.com/maxwellcandra/ChiMatcha.git',
