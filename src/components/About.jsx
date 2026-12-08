@@ -12,7 +12,7 @@ function About() {
 
         <div className="about-content">
           <p>
-            I'm a Computer Science student majoring in Interactive Multimedia at BINUS University. I'm interested in software development, UI/UX design, and interactive digital experiences.
+            I'm a Computer Science student majoring in Interactive Multimedia at BINUS University. I'm interested in UI/UX Design, Wireframing and Interactive Digital Experiences.
           </p>
 
           <p>
