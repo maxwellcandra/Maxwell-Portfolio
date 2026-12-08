@@ -78,7 +78,7 @@ function Projects() {
           </div>
 
           <p>
-            A selection of projects spanning software development, UI/UX, and interactive multimedia.
+            A selection of projects spanning UI/UX, and Interactive Multimedia.
           </p>
         </div>
 
